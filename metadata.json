@@ -1,0 +1,6 @@
+{
+  "name": "Jumping Ball Game",
+  "description": "یک بازی اندرویدی جذاب با تم سیاه و سفید که در آن یک توپ سفید با ضربه روی صفحه روی سطوح تاریک پرواز کرده و از روی موانع می‌پرد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
